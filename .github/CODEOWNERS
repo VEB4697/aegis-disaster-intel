@@ -1,0 +1,14 @@
+# Replace with real GitHub handles
+/hardware/            @VEB4697
+/firmware/            @H-HANDLE
+/frontend/            @H-HANDLE
+/mobile-pwa/          @H-HANDLE
+/ml/src/flood/        @A1-HANDLE
+/ml/src/heatwave/     @A1-HANDLE
+/ml/src/explain/      @A1-HANDLE
+/ml/src/landslide/    @A2-HANDLE
+/backend/             @A3-HANDLE
+/infra/               @A3-HANDLE
+/simulator/           @A3-HANDLE
+/docs/                @LEADER-HANDLE
+/demo/                @LEADER-HANDLE

@@ -1,0 +1,13 @@
+// Copy to config.h (git-ignored). One build per node: change NODE_ID / MODULE.
+#pragma once
+#define WIFI_SSID   "your-hotspot"
+#define WIFI_PASS   "your-pass"
+#define MQTT_HOST   "192.168.1.10"
+#define MQTT_PORT   1883
+#define NODE_ID     "flood-01"
+#define NODE_LAT    19.9975
+#define NODE_LON    73.7898
+#define SENSOR_MOUNT_HEIGHT_CM 500.0   // sensor face to river baseline (calibrate on site)
+#define TRIG_PIN 5
+#define ECHO_PIN 18
+#define SLEEP_SECONDS 30

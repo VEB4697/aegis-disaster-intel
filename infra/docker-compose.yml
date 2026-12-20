@@ -1,0 +1,26 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    env_file: ../.env
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    ports: ["5432:5432"]
+  mqtt:
+    image: eclipse-mosquitto:2
+    volumes: ["./mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro"]
+    ports: ["1883:1883"]
+  backend:
+    build: ../backend
+    env_file: ../.env
+    environment:
+      MQTT_ENABLED: "true"
+      MQTT_HOST: mqtt
+    depends_on: [db, mqtt]
+    ports: ["8000:8000"]
+  web:
+    build: ../frontend
+    depends_on: [backend]
+    ports: ["8080:80"]
+volumes:
+  pgdata:
